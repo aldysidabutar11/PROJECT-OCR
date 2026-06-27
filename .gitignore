@@ -1,0 +1,23 @@
+# Poppler (binary dependency, download terpisah)
+poppler-25.12.0/
+poppler-windows-25.12.0-0/
+
+# Output & data sample (opsional, hapus baris ini kalau mau ikut diarsipkan)
+*_hasil.csv
+
+# File temporary OCR
+_temp_ocr_*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
